@@ -8,25 +8,25 @@ Per impostare i messaggi: WhatsApp Business → **Strumenti aziendali → Messag
 Si invia al primo messaggio di un nuovo cliente, oppure dopo 14 giorni senza messaggi.
 
 > Buongiorno e grazie per aver scritto a IMI Service! 👋
-> Per organizzare un sopralluogo gratuito ci dica:
-> 1️⃣ che tipo di pulizia le serve (ufficio, condominio, casa, fine lavori, vetrate…)
-> 2️⃣ in che zona
-> 3️⃣ quando le farebbe comodo che passiamo a vedere
-> Dopo il sopralluogo le mandiamo un preventivo scritto, voce per voce. Le rispondiamo al più presto, dal lunedì al sabato dalle 9 alle 19.
+> Abbiamo ricevuto il suo messaggio: la ricontattiamo a breve per fissare il sopralluogo gratuito.
+> Dopo il sopralluogo le mandiamo un preventivo scritto, voce per voce.
+> Siamo disponibili dal lunedì al sabato, dalle 9 alle 19.
 
 ## Messaggio di assenza
 Impostazione consigliata: **"Fuori dall'orario di apertura"**.
 
 > Grazie per il messaggio! In questo momento siamo chiusi: rispondiamo dal lunedì al sabato, dalle 9 alle 19.
-> Intanto, se vuole, ci scriva che tipo di pulizia le serve e in che zona: alla riapertura la ricontattiamo per fissare il sopralluogo gratuito.
+> Abbiamo ricevuto il suo messaggio: alla riapertura la ricontattiamo noi per fissare il sopralluogo gratuito.
 > IMI Service
 
 ## Risposte rapide
+Chi scrive dal preventivo del sito ha già indicato servizio, zona e tempi: in quel caso basta /sopralluogo. Le altre risposte servono quando quei dati mancano.
+
 Nella chat si scrive "/" e si sceglie la risposta. Prima di inviare, sostituire i campi tra parentesi quadre.
 
 | Scorciatoia | Testo |
 |---|---|
-| /preventivo | Per farle un preventivo preciso veniamo prima a vedere di persona: il sopralluogo è gratuito e senza impegno, e dopo le mandiamo un preventivo scritto, voce per voce. Mi dice che tipo di ambiente è, in che zona e quando le farebbe comodo che passiamo? |
+| /preventivo | Per farle un preventivo preciso veniamo prima a vedere di persona: il sopralluogo è gratuito e senza impegno, e dopo le mandiamo un preventivo scritto, voce per voce. Mi indica l'indirizzo e quando le farebbe comodo che passiamo? |
 | /sopralluogo | Possiamo venire a vedere di persona, gratis e senza impegno: così il preventivo è preciso, senza sorprese. Le va bene [giorno] alle [ora]? Mi lascia l'indirizzo e un nome di riferimento? |
 | /foto | Se riesce, ci mandi 3–4 foto degli ambienti (anche col telefono, viste generali): ci aiutano a capire il lavoro e a organizzare il sopralluogo. Il prezzo glielo diamo dopo aver visto di persona. |
 | /zone | Lavoriamo a Sesto San Giovanni, Cinisello Balsamo, Cologno Monzese, Bresso, Monza, Brugherio e Milano. Per altre zone ci chieda pure: valutiamo anche le trasferte. |
