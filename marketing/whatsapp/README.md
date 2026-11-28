@@ -10,12 +10,12 @@ Si invia al primo messaggio di un nuovo cliente, oppure dopo 14 giorni senza mes
 > Buongiorno e grazie per aver scritto a IMI Service! 👋
 > Abbiamo ricevuto il suo messaggio: la ricontattiamo a breve per fissare il sopralluogo gratuito.
 > Dopo il sopralluogo le mandiamo un preventivo scritto, voce per voce.
-> Siamo disponibili dal lunedì al sabato, dalle 9 alle 19.
+> (Rispondiamo ai messaggi dal lunedì al sabato, dalle 9 alle 19. Le pulizie le facciamo anche la sera, di notte e nel weekend.)
 
 ## Messaggio di assenza
 Impostazione consigliata: **"Fuori dall'orario di apertura"**.
 
-> Grazie per il messaggio! In questo momento siamo chiusi: rispondiamo dal lunedì al sabato, dalle 9 alle 19.
+> Grazie per il messaggio! In questo momento l'ufficio è chiuso: rispondiamo ai messaggi dal lunedì al sabato, dalle 9 alle 19.
 > Abbiamo ricevuto il suo messaggio: alla riapertura la ricontattiamo noi per fissare il sopralluogo gratuito.
 > IMI Service
 
