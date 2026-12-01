@@ -88,3 +88,10 @@ Fonte: Keyword Planner dell'account, letto con Windsor.ai il 25/11/2026. I valor
 1. Impostazioni di **entrambe** le campagne → Località → **"Presenza: persone che si trovano o si trovano regolarmente nelle località scelte"**. Oggi è impostato "Presenza o interesse".
 2. Conversione "Contatto": metodo **Clic** e conversioni avanzate **spente**.
 3. PMax: aggiungere il secondo gruppo di asset "Uffici" e i video YouTube, quando sono pronti.
+
+## Controllo del 1/12/2026
+- PMax 25/11–1/12: 336 clic, ~27,80 €, 1 conversione. Quasi tutti i clic da YouTube, Display e Discover su telefono; da Ricerca Google 0 clic.
+- PMax: la lingua era solo inglese → impostata italiano + arabo.
+- Tolta la parola esclusa "gratis" da PMax e Ricerca: bloccava ricerche come "preventivo gratis".
+- Ricerca: reti già corrette (solo Google, niente partner, niente Display), località "Presenza". Annunci approvati, 5 RSA, 60 parole chiave, estensioni presenti.
+- Ancora da fare (serve conferma): tetto CPC 2,50 €, accensione di campagna, gruppi, parole chiave e annunci, eventuale orario esteso.
