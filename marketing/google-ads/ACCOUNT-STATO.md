@@ -88,3 +88,21 @@ Fonte: Keyword Planner dell'account, letto con Windsor.ai il 25/11/2026. I valor
 1. Impostazioni di **entrambe** le campagne → Località → **"Presenza: persone che si trovano o si trovano regolarmente nelle località scelte"**. Oggi è impostato "Presenza o interesse".
 2. Conversione "Contatto": metodo **Clic** e conversioni avanzate **spente**.
 3. PMax: aggiungere il secondo gruppo di asset "Uffici" e i video YouTube, quando sono pronti.
+
+## Controllo del 1/12/2026
+- PMax 25/11–1/12: 336 clic, ~27,80 €, 1 conversione. Quasi tutti i clic da YouTube, Display e Discover su telefono; da Ricerca Google 0 clic.
+- PMax: la lingua era solo inglese → impostata italiano + arabo.
+- Tolta la parola esclusa "gratis" da PMax e Ricerca: bloccava ricerche come "preventivo gratis".
+- Ricerca: reti già corrette (solo Google, niente partner, niente Display), località "Presenza". Annunci approvati, 5 RSA, 60 parole chiave, estensioni presenti.
+
+## Accensione della ricerca (2/12/2026)
+Budget totale 10 €/giorno, scelto dal cliente.
+- Ricerca 24544205976: ACCESA, 6 €/giorno, tetto CPC 2,50 €, tutti i giorni 7–22. Accesi 3 gruppi, 60 parole chiave e 5 annunci.
+- PMax 24549071000: budget da 5 a 4 €/giorno.
+- Da controllare dopo 7 giorni: termini di ricerca, CPC medio, conversioni per campagna.
+
+## Milano come zona principale (2/12/2026)
+- Aggiunta Milano (1008463) alla zona di Ricerca e PMax, insieme ai 6 comuni.
+- Ricerca: 12 nuove parole chiave "… milano" (4 per gruppo, frase + esatta). Testi dei 5 annunci da "Sesto" a "Milano", percorsi uffici/milano, condomini/milano, impresa-pulizie/milano.
+- PMax: titoli, titoli lunghi e descrizioni con "Sesto" sostituiti da versioni con "Milano".
+- Campagna di ricerca ritrovata in pausa alle 17:17 (gruppi, annunci e parole chiave) dopo l'accensione delle 11:40: riattivato tutto. Causa da verificare nella Cronologia modifiche.
