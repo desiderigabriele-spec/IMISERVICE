@@ -489,7 +489,7 @@ h1, h2, h3 { margin: 0; font-weight: 800; letter-spacing: -0.015em; line-height:
 p { margin: 0; }
 .kicker { font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
 .hl { background: linear-gradient(transparent 60%, var(--yellow) 60%); }
-.btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 20px; border-radius: 999px; border: 0; font: 800 16px/1 var(--font); text-decoration: none; cursor: pointer; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 20px; border-radius: 0; border: 0; font: 800 16px/1 var(--font); text-decoration: none; cursor: pointer; }
 .btn-y { background: var(--yellow); color: var(--navy); }
 .btn-w { background: var(--green); color: #fff; }
 .btn-d { background: var(--navy); color: #fff; }
@@ -507,25 +507,25 @@ section { scroll-margin-top: 72px; }
 @media (min-width: 1000px) { .top img { height: 70px; } }
 .top a.cta { white-space: nowrap; }
 @media (max-width: 400px) { .top img { height: 52px; } .top a.cta { font-size: 13px; padding: 9px 12px; } }
-.top a.cta { font-weight: 800; font-size: 14px; color: var(--navy); text-decoration: none; background: var(--yellow); padding: 10px 14px; border-radius: 999px; }
+.top a.cta { font-weight: 800; font-size: 14px; color: var(--navy); text-decoration: none; background: var(--yellow); padding: 10px 14px; border-radius: 0; }
 
 /* Hero: cosa facciamo, subito */
 .hero { padding-block: 22px 8px; }
 .hero .wrap { display: flex; flex-direction: column; gap: 14px; }
 .hero h1 { font-size: clamp(31px, 8.4vw, 42px); }
-.stage { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 3; max-width: 100%; background: var(--line); box-shadow: 0 22px 40px -26px rgba(14,26,43,.6); }
+.stage { position: relative; border-radius: 0; overflow: hidden; aspect-ratio: 4 / 3; max-width: 100%; background: var(--line); box-shadow: 0 22px 40px -26px rgba(14,26,43,.6); }
 .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .hero h1 .city { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; line-height: 1.35; letter-spacing: 0; color: var(--muted); margin-bottom: 8px; }
 .hero h1 .big { display: block; }
 .hero h1 .city svg { width: 16px; height: 16px; color: var(--navy); flex: none; }
 /* timbro "Dal 2008" sulla foto */
-.stage .stamp { position: absolute; right: 12px; top: 12px; z-index: 2; border: 3px solid var(--yellow); background: var(--navy); color: #fff; border-radius: 14px; padding: 7px 12px 8px; text-align: center; transform: rotate(4deg); box-shadow: 0 10px 20px -10px rgba(0,0,0,.6); }
+.stage .stamp { position: absolute; right: 12px; top: 12px; z-index: 2; border: 3px solid var(--yellow); background: var(--navy); color: #fff; border-radius: 0; padding: 7px 12px 8px; text-align: center; transform: rotate(4deg); box-shadow: 0 10px 20px -10px rgba(0,0,0,.6); }
 .stage .stamp small { display: block; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--yellow); line-height: 1.2; }
 .stage .stamp b { display: block; font-size: 34px; line-height: 1; font-weight: 800; letter-spacing: -.03em; }
-.stage .now { position: absolute; left: 12px; bottom: 12px; z-index: 2; background: var(--navy); color: #fff; font-weight: 800; font-size: 15px; padding: 8px 14px; border-radius: 999px; }
+.stage .now { position: absolute; left: 12px; bottom: 12px; z-index: 2; background: var(--navy); color: #fff; font-weight: 800; font-size: 15px; padding: 8px 14px; border-radius: 0; }
 .stage .now b { color: var(--yellow); }
 .dots { display: flex; gap: 6px; flex-wrap: wrap; }
-.dots button { font: 800 13px var(--font); color: var(--navy); padding: 6px 11px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--paper); cursor: pointer; transition: background .3s, border-color .3s; }
+.dots button { font: 800 13px var(--font); color: var(--navy); padding: 6px 11px; border-radius: 0; border: 1.5px solid var(--line); background: var(--paper); cursor: pointer; transition: background .3s, border-color .3s; }
 .dots button:hover { border-color: var(--navy); }
 .dots button.on { background: var(--yellow); border-color: #f0bd00; }
 .ctas { display: grid; gap: 10px; }
@@ -533,7 +533,7 @@ section { scroll-margin-top: 72px; }
 .trust span::before { content: "✓ "; color: var(--green); font-weight: 800; }
 
 /* Video */
-.video { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 1 / 1; max-width: 100%; background: var(--navy); box-shadow: 0 22px 40px -26px rgba(14,26,43,.6); }
+.video { position: relative; border-radius: 0; overflow: hidden; aspect-ratio: 1 / 1; max-width: 100%; background: var(--navy); box-shadow: 0 22px 40px -26px rgba(14,26,43,.6); }
 .video video { width: 100%; height: 100%; display: block; object-fit: cover; cursor: pointer; }
 .sound.off { display: none; }
 .vc { position: absolute; inset: 0; z-index: 3; opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; background: linear-gradient(rgba(0,0,0,.28), rgba(0,0,0,0) 30%, rgba(0,0,0,0) 55%, rgba(0,0,0,.6)); pointer-events: none; }
@@ -542,7 +542,7 @@ section { scroll-margin-top: 72px; }
 .video.ui .sound { opacity: 0; pointer-events: none; }
 .vc button { border: 0; background: none; color: #fff; cursor: pointer; display: grid; place-items: center; padding: 0; }
 .vc .mid { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); display: flex; justify-content: center; align-items: center; gap: 30px; }
-.vc .mid button { width: 52px; height: 52px; border-radius: 50%; background: rgba(0,0,0,.45); font: 800 14px var(--font); }
+.vc .mid button { width: 52px; height: 52px; border-radius: 0; background: rgba(0,0,0,.45); font: 800 14px var(--font); }
 .vc .mid .vplay { width: 70px; height: 70px; }
 .vc .mid .vplay svg { width: 32px; height: 32px; }
 .vc .bot { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 12px 8px; display: flex; flex-direction: column; }
@@ -553,39 +553,41 @@ section { scroll-margin-top: 72px; }
 .vc input[type=range] { width: 100%; height: 22px; margin: 0; accent-color: var(--yellow); cursor: pointer; }
 .video:fullscreen { border-radius: 0; aspect-ratio: auto; width: 100vw; height: 100vh; background: #000; }
 .video:fullscreen video { object-fit: contain; }
-.sound { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; display: flex; align-items: center; gap: 10px; white-space: nowrap; background: var(--yellow); color: var(--navy); border: 0; border-radius: 999px; padding: 18px 28px; font: 800 19px var(--font); cursor: pointer; box-shadow: 0 0 0 0 rgba(255,210,60,.7), 0 12px 28px rgba(0,0,0,.4); animation: soundPulse 1.8s ease-out infinite; transition: all .35s ease; }
+.sound { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; display: flex; align-items: center; gap: 10px; white-space: nowrap; background: var(--yellow); color: var(--navy); border: 0; border-radius: 0; padding: 18px 28px; font: 800 19px var(--font); cursor: pointer; box-shadow: 0 0 0 0 rgba(255,210,60,.7), 0 12px 28px rgba(0,0,0,.4); animation: soundPulse 1.8s ease-out infinite; transition: all .35s ease; }
 @keyframes soundPulse { 0% { box-shadow: 0 0 0 0 rgba(255,210,60,.7), 0 12px 28px rgba(0,0,0,.4); } 70% { box-shadow: 0 0 0 22px rgba(255,210,60,0), 0 12px 28px rgba(0,0,0,.4); } 100% { box-shadow: 0 0 0 0 rgba(255,210,60,0), 0 12px 28px rgba(0,0,0,.4); } }
 @media (prefers-reduced-motion: reduce) { .sound { animation: none; } }
 /* Punti con un'icona diversa per ognuno (al posto delle spunte) */
 .feat { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
 .feat li { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: center; font-weight: 700; line-height: 1.35; }
-.feat svg, .tiles svg { width: 44px; height: 44px; padding: 10px; border-radius: 13px; background: var(--yellow); color: var(--navy); }
+.ic .f { fill: var(--yellow); stroke: none; }
+.ic .s { stroke: var(--yellow); }
+.feat svg, .tiles svg { width: 44px; height: 44px; padding: 10px; border-radius: 0; background: var(--navy); color: #fff; }
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0; margin: 0; list-style: none; }
-.tiles li { background: var(--paper); border: 1.5px solid var(--line); border-radius: 18px; padding: 14px 12px; display: flex; flex-direction: column; gap: 10px; font-weight: 800; font-size: 15px; line-height: 1.3; }
+.tiles li { background: var(--paper); border: 1.5px solid var(--line); border-radius: 0; padding: 14px 12px; display: flex; flex-direction: column; gap: 10px; font-weight: 800; font-size: 15px; line-height: 1.3; }
 /* Per chi: tre domande, si apre la propria */
 .who { display: flex; flex-direction: column; gap: 10px; }
-.who > button { font: 800 16px/1.3 var(--font); color: var(--navy); text-align: left; cursor: pointer; background: var(--paper); border: 2px solid var(--line); border-radius: 18px; padding: 14px; display: flex; gap: 12px; align-items: center; }
-.who > button svg { width: 40px; height: 40px; flex: none; padding: 8px; border-radius: 12px; background: var(--yellow); color: var(--navy); }
+.who > button { font: 800 16px/1.3 var(--font); color: var(--navy); text-align: left; cursor: pointer; background: var(--paper); border: 2px solid var(--line); border-radius: 0; padding: 14px; display: flex; gap: 12px; align-items: center; }
+.who > button svg { width: 40px; height: 40px; flex: none; padding: 8px; border-radius: 0; background: var(--navy); color: #fff; }
 .who > button::after { content: "+"; margin-left: auto; font-size: 22px; line-height: 1; }
-.who > button[aria-expanded="true"] { border-color: var(--navy); background: var(--navy); color: #fff; border-radius: 18px 18px 0 0; }
+.who > button[aria-expanded="true"] { border-color: var(--navy); background: var(--navy); color: #fff; border-radius: 0; }
 .who > button[aria-expanded="true"]::after { content: "–"; }
-.who .ans { background: var(--paper); border: 2px solid var(--navy); border-top: 0; margin-top: -10px; border-radius: 0 0 18px 18px; padding: 16px 14px 14px; display: flex; flex-direction: column; gap: 12px; }
+.who .ans { background: var(--paper); border: 2px solid var(--navy); border-top: 0; margin-top: -10px; border-radius: 0; padding: 16px 14px 14px; display: flex; flex-direction: column; gap: 12px; }
 .who .ans[hidden] { display: none; }
 .who .ans .pr { font-size: 18px; font-weight: 800; line-height: 1.3; }
 .mini { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
 .mini li { padding-left: 18px; position: relative; }
-.mini li::before { content: ""; position: absolute; left: 0; top: 10px; width: 9px; height: 3px; background: var(--yellow); border-radius: 2px; }
+.mini li::before { content: ""; position: absolute; left: 0; top: 10px; width: 9px; height: 3px; background: var(--yellow); border-radius: 0; }
 /* Come lavoriamo: schede da scorrere di lato */
 .car { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; scrollbar-width: none; }
 .car::-webkit-scrollbar { display: none; }
-.car .card { flex: 0 0 82%; scroll-snap-align: start; background: var(--navy); color: #fff; border-radius: 20px; padding: 18px; min-height: 210px; display: flex; flex-direction: column; gap: 8px; position: relative; overflow: hidden; }
-.car .card svg { width: 36px; height: 36px; color: var(--yellow); }
+.car .card { flex: 0 0 82%; scroll-snap-align: start; background: var(--navy); color: #fff; border-radius: 0; padding: 18px; min-height: 210px; display: flex; flex-direction: column; gap: 8px; position: relative; overflow: hidden; }
+.car .card svg { width: 36px; height: 36px; color: #fff; }
 .car .card b { font-size: 19px; }
 .car .card span { color: #cfd6e2; font-weight: 600; font-size: 15px; max-width: 70%; }
 .car .card em { position: absolute; right: 12px; bottom: 4px; font: 800 100px/.8 var(--font); font-style: normal; color: transparent; -webkit-text-stroke: 2px var(--yellow); }
 .cdots { display: flex; gap: 0; justify-content: center; }
 .cdots button { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; transition: width .2s; }
-.cdots button::before { content: ""; width: 8px; height: 8px; border-radius: 4px; background: var(--line); transition: width .2s, background .2s; }
+.cdots button::before { content: ""; width: 8px; height: 8px; border-radius: 0; background: var(--line); transition: width .2s, background .2s; }
 .cdots button.on { width: 30px; }
 .cdots button.on::before { width: 22px; background: var(--navy); }
 .points li { display: flex; gap: 10px; align-items: flex-start; }
@@ -595,14 +597,14 @@ section { scroll-margin-top: 72px; }
 .svc { padding-block: 34px 0; }
 .svc .wrap { display: flex; flex-direction: column; gap: 12px; }
 .svc h3 { font-size: 24px; }
-.photo { position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 3 / 2; max-width: 100%; background: var(--line); }
+.photo { position: relative; border-radius: 0; overflow: hidden; aspect-ratio: 3 / 2; max-width: 100%; background: var(--line); }
 .photo canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.photo .tag { position: absolute; top: 12px; left: 12px; z-index: 2; background: rgba(14,26,43,.86); color: #fff; font-weight: 800; font-size: 13px; padding: 6px 11px; border-radius: 999px; transition: background .3s, color .3s; }
+.photo .tag { position: absolute; top: 12px; left: 12px; z-index: 2; background: rgba(14,26,43,.86); color: #fff; font-weight: 800; font-size: 13px; padding: 6px 11px; border-radius: 0; transition: background .3s, color .3s; }
 .photo.done .tag { background: var(--yellow); color: var(--navy); }
 .meter { display: flex; flex-direction: column; gap: 6px; }
 .meter .row { display: flex; justify-content: space-between; font-weight: 800; font-size: 13px; font-variant-numeric: tabular-nums; }
-.meter .track { height: 6px; border-radius: 9px; background: var(--line); overflow: hidden; }
-.meter .fill { height: 100%; width: 0; background: var(--navy); border-radius: 9px; transition: background .3s; }
+.meter .track { height: 6px; border-radius: 0; background: var(--line); overflow: hidden; }
+.meter .fill { height: 100%; width: 0; background: var(--navy); border-radius: 0; transition: background .3s; }
 .svc.done .fill { background: var(--green); }
 .svc .btn { opacity: .65; transition: opacity .4s; }
 .svc.done .btn { opacity: 1; }
@@ -616,14 +618,14 @@ section { scroll-margin-top: 72px; }
 /* Zone: il furgone parte da Milano e percorre la strada mentre scorri */
 .road { position: relative; width: 100%; max-width: 420px; aspect-ratio: 4 / 5; margin: 0 auto; }
 .road svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.road button { position: absolute; transform: translate(-50%, -50%); font: 800 13px var(--font); padding: 5px 10px; border-radius: 999px; border: 1.5px solid var(--navy); background: var(--paper); color: var(--navy); cursor: pointer; white-space: nowrap; }
+.road button { position: absolute; transform: translate(-50%, -50%); font: 800 13px var(--font); padding: 5px 10px; border-radius: 0; border: 1.5px solid var(--navy); background: var(--paper); color: var(--navy); cursor: pointer; white-space: nowrap; }
 .road button.home { background: var(--yellow); font-size: 14px; }
 .road button { z-index: 1; }
 /* furgone 3D: 16 direzioni in un'unica immagine, si mostra quella giusta per la curva */
 .road.vis .van { background-image: url(assets/img/furgone.webp); }
 .road .van { position: absolute; z-index: 2; width: 24%; aspect-ratio: 1 / 1; transform: translate(-50%, -56%); background: 0 0 / 1600% 100% no-repeat; pointer-events: none; }
 .road button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
-.zres { background: var(--paper); border: 2px solid var(--green); border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 10px; font-weight: 800; }
+.zres { background: var(--paper); border: 2px solid var(--green); border-radius: 0; padding: 14px; display: flex; flex-direction: column; gap: 10px; font-weight: 800; }
 .zres .ok { color: var(--green); font-size: 17px; }
 .zmore { font-weight: 600; color: var(--muted); }
 .zmore a { color: var(--navy); font-weight: 800; }
@@ -632,20 +634,22 @@ section { scroll-margin-top: 72px; }
 .pv-trust { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13.5px; font-weight: 700; color: var(--muted); }
 .pv-how { margin: -6px 0 14px; font-size: 15.5px; line-height: 1.45; color: var(--muted); }
 .pv-trust li { display: flex; align-items: center; gap: 6px; }
-.pv-trust li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
-.pv { background: var(--paper); border: 1px solid var(--line); border-radius: 22px; padding: 18px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 22px 40px -30px rgba(14,26,43,.55); }
+.pv-trust li::before { content: ""; width: 7px; height: 7px; border-radius: 0; background: var(--green); }
+.pv { background: var(--paper); border: 1px solid var(--line); border-radius: 0; padding: 18px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 22px 40px -30px rgba(14,26,43,.55); }
 .pv-prog { display: flex; justify-content: space-between; font-size: 13px; font-weight: 800; color: var(--muted); }
-.pv-bar { height: 5px; border-radius: 9px; background: var(--line); overflow: hidden; }
+.pv-bar { height: 5px; border-radius: 0; background: var(--line); overflow: hidden; }
 .pv-bar i { display: block; height: 100%; background: var(--navy); transition: width .35s ease; }
 .pv-q { font-size: 20px; font-weight: 800; margin: 0; }
 .pv-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
 .pv-opts.one { grid-template-columns: 1fr; }
-.pv-opt { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; text-align: left; padding: 13px; border-radius: 16px; border: 1.5px solid var(--line); background: #fff; font: 800 15px var(--font); color: var(--navy); cursor: pointer; transition: border-color .2s, background .2s, color .2s; }
+.pv-opt { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; text-align: left; padding: 13px; border-radius: 0; border: 1.5px solid var(--line); background: #fff; font: 800 15px var(--font); color: var(--navy); cursor: pointer; transition: border-color .2s, background .2s, color .2s; }
 .pv-opts.one .pv-opt { flex-direction: row; align-items: center; }
-.pv-opt svg { width: 24px; height: 24px; flex: none; }
+.pv-opt svg { width: 36px; height: 36px; padding: 7px; flex: none; background: var(--navy); color: #fff; }
 .pv-opt:hover { border-color: var(--navy); }
 .pv-opt.sel { background: var(--navy); border-color: var(--navy); color: #fff; }
-.pv-opt.sel svg { color: var(--yellow); }
+.pv-opt.sel svg { background: var(--yellow); color: var(--navy); }
+.pv-opt.sel .ic .f { fill: var(--navy); }
+.pv-opt.sel .ic .s { stroke: var(--navy); }
 .pv-back { align-self: flex-start; background: none; border: 0; padding: 4px 0; font: 700 14px var(--font); color: var(--muted); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .pv-sum { margin: 0; display: grid; }
 .pv-sum div { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
@@ -658,16 +662,16 @@ section { scroll-margin-top: 72px; }
 
 /* Recensioni Google */
 .rv-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
-.rv-g { width: 44px; height: 44px; border-radius: 12px; background: #fff; border: 1.5px solid var(--line); display: grid; place-items: center; flex: none; }
+.rv-g { width: 44px; height: 44px; border-radius: 0; background: #fff; border: 1.5px solid var(--line); display: grid; place-items: center; flex: none; }
 .rv-g svg { width: 26px; height: 26px; }
 .rv-score { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .rv-num { font-size: 32px; font-weight: 800; line-height: 1; }
 .rv-stars { color: #E8A400; letter-spacing: 2px; font-size: 18px; line-height: 1; }
 .rv-count { width: 100%; font-size: 14px; font-weight: 700; color: var(--muted); }
 .rv-list { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(270px, 84%); gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; margin-bottom: 16px; }
-.rv-card { scroll-snap-align: start; background: var(--paper); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.rv-card { scroll-snap-align: start; background: var(--paper); border: 1.5px solid var(--line); border-radius: 0; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .rv-top { display: flex; align-items: center; gap: 10px; }
-.rv-av { width: 38px; height: 38px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 800; display: grid; place-items: center; flex: none; }
+.rv-av { width: 38px; height: 38px; border-radius: 0; background: var(--navy); color: #fff; font-weight: 800; display: grid; place-items: center; flex: none; }
 .rv-who { display: flex; flex-direction: column; min-width: 0; }
 .rv-name { font-weight: 800; color: var(--navy); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 a.rv-name:hover { text-decoration: underline; }
@@ -684,10 +688,10 @@ a.rv-name:hover { text-decoration: underline; }
 
 /* FAQ */
 .faq { display: grid; gap: 8px; }
-.faq details { background: var(--paper); border: 1.5px solid var(--line); border-radius: 16px; padding: 0 16px; }
+.faq details { background: var(--paper); border: 1.5px solid var(--line); border-radius: 0; padding: 0 16px; }
 .faq summary { cursor: pointer; list-style: none; font-weight: 800; padding: 15px 30px 15px 0; position: relative; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; border-radius: 50%; background: var(--yellow); display: grid; place-items: center; }
+.faq summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; border-radius: 0; background: var(--yellow); display: grid; place-items: center; }
 .faq details[open] summary::after { content: "−"; }
 .faq p { color: var(--muted); font-weight: 600; padding-bottom: 15px; }
 
@@ -722,7 +726,7 @@ a.rv-name:hover { text-decoration: underline; }
 
 /* Barra contatti fissa (solo telefono) */
 .mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 8px; padding: 8px max(12px, env(safe-area-inset-left, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)); background: rgba(255,253,248,.96); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-top: 1px solid var(--line); box-shadow: 0 -8px 20px rgba(14,26,43,.08); }
-.mbar a { height: 50px; border-radius: 14px; display: flex; align-items: center; justify-content: center; gap: 7px; font: 800 15px var(--font); text-decoration: none; }
+.mbar a { height: 50px; border-radius: 0; display: flex; align-items: center; justify-content: center; gap: 7px; font: 800 15px var(--font); text-decoration: none; }
 .mbar svg { width: 20px; height: 20px; flex: none; }
 .mbar .m-tel { background: var(--navy); color: #fff; }
 .mbar .m-wa { background: var(--green); color: #fff; }
@@ -820,7 +824,7 @@ a.rv-name:hover { text-decoration: underline; }
 <main id="contenuto">
 <section class="hero">
   <div class="wrap">
-    <h1><span class="city"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Impresa di pulizie a Milano, Sesto San Giovanni e Monza</span> <span class="big">Puliamo uffici, condomini e cantieri. <span class="hl">Anche di notte.</span></span></h1>
+    <h1><span class="city"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M10.5 8h3v3h-3z"/><path d="M12 21s-6.5-6-6.5-11.5a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21z"/></svg>Impresa di pulizie a Milano, Sesto San Giovanni e Monza</span> <span class="big">Puliamo uffici, condomini e cantieri. <span class="hl">Anche di notte.</span></span></h1>
     <div class="stage" id="stage"><canvas></canvas><span class="stamp"><small>Dal</small><b>2008</b></span><span class="now" id="now"><b>Uffici</b></span></div>
     <div class="dots" id="dots"></div>
     <div class="ctas">
@@ -854,10 +858,10 @@ a.rv-name:hover { text-decoration: underline; }
       </div>
     </div>
     <ul class="tiles">
-      <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l4 4v16H6zM14 2v5h5"/><path d="m9 14 2 2 4-4"/></svg>Impresa regolare, attiva dal 2008</li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>Squadra propria, anche di sera e di notte</li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h3v9M4 12h15v5H4z"/><circle cx="7" cy="19" r="2"/><circle cx="16" cy="19" r="2"/></svg>Attrezzature industriali e prodotti certificati</li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l4 4v16H6zM14 2v5h5M9 12h7M9 16h5"/></svg>Preventivo scritto, voce per voce</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M9 17.5h4V20H9z"/><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 11h7 M9 14.5h7"/></svg>Impresa regolare, attiva dal 2008</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M21 9.6A3.7 3.7 0 1 1 17.3 5a2.9 2.9 0 0 0 3.7 4.6z"/><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M3.5 20v-1.5A4.5 4.5 0 0 1 8 14h2a4.5 4.5 0 0 1 4.5 4.5V20"/></svg>Squadra propria, anche di sera e di notte</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M10.5 7.5h3v3h-3z"/><path d="M17 9a5 5 0 1 1-10 0 5 5 0 0 1 10 0z M9 13.4L7.5 21l4.5-2.6 4.5 2.6-1.5-7.6"/></svg>Attrezzature industriali e prodotti certificati</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M8.5 9.2h2v2h-2z M8.5 13.2h2v2h-2z M8.5 17.2h2v2h-2z"/><path d="M6 4.5h12V21H6z M9 3h6v3H9z M12.5 10.2H16 M12.5 14.2H16 M12.5 18.2H16"/></svg>Preventivo scritto, voce per voce</li>
     </ul>
   </div>
 </section>
@@ -872,27 +876,27 @@ a.rv-name:hover { text-decoration: underline; }
 <section class="svc" id="svc-uffici"><div class="wrap"><p class="kicker"><span class="num">01</span> · Uffici</p><h3>Il tuo ufficio pulito prima che arrivi tu.</h3>
       <div class="photo"><canvas></canvas><span class="tag">Scorri: si pulisce</span></div>
       <div class="meter"><div class="row"><span>Pulizia</span><span class="v">0%</span></div><div class="track"><div class="fill"></div></div></div>
-      <ul class="feat"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10h6v11H9zM10 10V7h4v3M14 7h3M19 5v1M21 7v1M19 9v1"></path></svg><span>Igienizzazione di postazioni, tastiere e maniglie</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6.5 7l1 14h9l1-14M10 11v6M14 11v6"></path></svg><span>Cestini e raccolta differenziata</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg><span>Di sera, di notte o nel weekend</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo per il tuo ufficio</a></div></section>
+      <ul class="feat"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M18.6 3.4h1.8v1.8h-1.8z M20.4 6.6h1.8v1.8h-1.8z M18.6 9.8h1.8v1.8h-1.8z"/><path d="M8 11h8v10H8z M10 11V8h4v3 M9 5h6v3H9z M15 6.5h2"/></svg><span>Igienizzazione di postazioni, tastiere e maniglie</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path d="M4.5 7h15 M9.5 7V4h5v3 M6.5 7l1 14h9l1-14"/><path class="s" d="M10 11v6 M14 11v6"/></svg><span>Cestini e raccolta differenziata</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M17.5 2.8l.85 2.05 2.05.85-2.05.85-.85 2.05-.85-2.05-2.05-.85 2.05-.85z"/><path d="M19.5 14.6A8 8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1z"/></svg><span>Di sera, di notte o nel weekend</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo per il tuo ufficio</a></div></section>
 <section class="svc" id="svc-condomini"><div class="wrap"><p class="kicker"><span class="num">02</span> · Condomini</p><h3>Scale e androni puliti, senza lamentele dei condòmini.</h3>
       <div class="photo"><canvas></canvas><span class="tag">Scorri: si pulisce</span></div>
       <div class="meter"><div class="row"><span>Pulizia</span><span class="v">0%</span></div><div class="track"><div class="fill"></div></div></div>
-      <ul class="feat"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4m-7 9.5 2 2 4-4"></path></svg><span>Calendario fisso con l'amministratore</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 9h11L19 21H5zM9 9c0-2.8 1.2-4.5 3-4.5S15 6.2 15 9M10 3.5l2 1.5 2-1.5"></path></svg><span>Rotazione ed esposizione dei sacchi</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.5"></rect><path d="M9.5 9 12 6.5 14.5 9M9.5 15l2.5 2.5 2.5-2.5"></path></svg><span>Ascensori, corrimano e vetri del portone</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo per il condominio</a></div></section>
+      <ul class="feat"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M13 13h4v4h-4z"/><path d="M3.5 5.5h17v15h-17z M3.5 10h17 M8 3v4.5 M16 3v4.5"/></svg><span>Calendario fisso con l'amministratore</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M8.3 10h7.4v2.6H8.3z"/><path d="M4 6.5h16 M5 6.5L6 4h12l1 2.5 M5.5 6.5L7 19h10l1.5-12.5 M9 21.5h.01 M15 21.5h.01"/></svg><span>Rotazione ed esposizione dei sacchi</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M8 7.5l2.6 3.6H5.4z M16 16.5l-2.6-3.6h5.2z"/><path d="M4 3h16v18H4z M12 3v18"/></svg><span>Ascensori, corrimano e vetri del portone</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo per il condominio</a></div></section>
 <section class="svc" id="svc-cantiere"><div class="wrap"><p class="kicker"><span class="num">03</span> · Fine cantiere</p><h3>Hai finito i lavori? Te la consegniamo pronta da abitare.</h3>
       <div class="photo"><canvas></canvas><span class="tag">Scorri: si pulisce</span></div>
       <div class="meter"><div class="row"><span>Pulizia</span><span class="v">0%</span></div><div class="track"><div class="fill"></div></div></div>
-      <ul class="feat"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="14" height="6" rx="1.5"></rect><path d="M18 6h2.5v5H12v3M11 14h2v7h-2z"></path></svg><span>Polvere fine, calce, stucco e vernice</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"></rect><path d="M12 3v18M4 12h16"></path></svg><span>Infissi, sanitari e pavimenti</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"></circle><path d="M11.2 11.8 20 3M16.5 6.5l2.5 2.5M14.5 8.5l2 2"></path></svg><span>Consegna chiavi in mano</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo fine cantiere</a></div></section>
+      <ul class="feat"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M5.4 5.4h10.2v2.2H5.4z"/><path d="M4 4h13v5H4z M17 6.5h3.5V12H11v3 M9.5 15h3v6h-3z"/></svg><span>Polvere fine, calce, stucco e vernice</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M6 5h4.4L6 9.4z"/><path d="M4 3h16v18H4z M12 3v18 M4 12h16"/></svg><span>Infissi, sanitari e pavimenti</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M6.5 11h2v2h-2z"/><path d="M11.5 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z M11.5 12H21 M17.5 12v3.5 M20.5 12v2.5"/></svg><span>Consegna chiavi in mano</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo fine cantiere</a></div></section>
 <section class="svc" id="svc-sgomberi"><div class="wrap"><p class="kicker"><span class="num">04</span> · Sgomberi</p><h3>Devi liberare casa? Svuotiamo, puliamo e te la ridiamo vuota.</h3>
       <div class="photo"><canvas></canvas><span class="tag">Scorri: si pulisce</span></div>
       <div class="meter"><div class="row"><span>Pulizia</span><span class="v">0%</span></div><div class="track"><div class="fill"></div></div></div>
-      <ul class="feat"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"></path></svg><span>Locali svuotati e puliti a fondo</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="m8.5 12 2.5 2.5 4.5-4.5"></path></svg><span>Smaltimento a norma</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-5h4v5"></path></svg><span>Pronto per il nuovo inquilino</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo sgombero</a></div></section>
+      <ul class="feat"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M6.9 5.55l1.8-.9 9 4.5-1.8.9z"/><path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z M3 7.5L12 12l9-4.5 M12 12v9"/></svg><span>Locali svuotati e puliti a fondo</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 3l8 3v5.5c0 4.6-3.4 8-8 9.5-4.6-1.5-8-4.9-8-9.5V6z"/><path class="s" d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Smaltimento a norma</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M10 14h4v6.5h-4z"/><path d="M3 11.5L12 4l9 7.5 M5.5 9.5v11h13v-11"/></svg><span>Pronto per il nuovo inquilino</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo sgombero</a></div></section>
 <section class="svc" id="svc-vetrate"><div class="wrap"><p class="kicker"><span class="num">05</span> · Vetrate</p><h3>Vetri e vetrine che si vedono puliti, anche in altezza.</h3>
       <div class="photo"><canvas></canvas><span class="tag">Scorri: si pulisce</span></div>
       <div class="meter"><div class="row"><span>Pulizia</span><span class="v">0%</span></div><div class="track"><div class="fill"></div></div></div>
-      <ul class="feat"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6"></path></svg><span>Vetrate di uffici e negozi</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v18M16 3v18M8 7h8M8 11h8M8 15h8M8 19h8"></path></svg><span>Superfici alte con attrezzatura dedicata</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8zM18.5 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"></path></svg><span>Senza aloni</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo vetrate</a></div></section>
+      <ul class="feat"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M7.5 12.5h5v4.5h-5z"/><path d="M3.5 4h17v5h-17z M9.2 4v5 M14.8 4v5 M5 9v11.5h14V9 M3 20.5h18"/></svg><span>Vetrate di uffici e negozi</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M19.5 3l2.6 3.6h-5.2z"/><path d="M6 21L9 3 M13 21L16 3 M8.4 7h6.8 M7.6 12h6.8 M6.8 17h6.8"/><path class="s" d="M19.5 7v6"/></svg><span>Superfici alte con attrezzatura dedicata</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M18 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/><path d="M10.5 3l1.9 5.6L18 10.5l-5.6 1.9L10.5 18l-1.9-5.6L3 10.5l5.6-1.9z"/></svg><span>Senza aloni</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo vetrate</a></div></section>
 <section class="svc" id="svc-pavimenti"><div class="wrap"><p class="kicker"><span class="num">06</span> · Pavimenti</p><h3>Il tuo pavimento torna come nuovo: marmo, parquet, gres, moquette.</h3>
       <div class="photo"><canvas></canvas><span class="tag">Scorri: si pulisce</span></div>
       <div class="meter"><div class="row"><span>Pulizia</span><span class="v">0%</span></div><div class="track"><div class="fill"></div></div></div>
-      <ul class="feat"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"></path></svg><span>Lavaggio e igienizzazione moquette</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"></path></svg><span>Lucidatura di marmo e parquet</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.5l9 5 9-5"></path></svg><span>Trattamenti specifici per ogni superficie</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo pavimenti</a></div></section>
+      <ul class="feat"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 3s6 7.2 6 11.5a6 6 0 0 1-12 0C6 10.2 12 3 12 3z"/><path class="s" d="M9 14.5a3 3 0 0 0 3 3"/></svg><span>Lavaggio e igienizzazione moquette</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M7 4h10l4 5H3z"/><path d="M7 4h10l4 5-9 11L3 9z M3 9h18 M9.5 9L12 20l2.5-11 M7 4l2.5 5L12 4l2.5 5L17 4"/></svg><span>Lucidatura di marmo e parquet</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M12 3l9 4.5-9 4.5-9-4.5z M3 12l9 4.5 9-4.5 M3 16.5L12 21l9-4.5"/></svg><span>Trattamenti specifici per ogni superficie</span></li></ul><a class="btn btn-d" href="#preventivo">Preventivo pavimenti</a></div></section>
 </div>
 
 <section class="sec" id="perchi">
@@ -900,11 +904,11 @@ a.rv-name:hover { text-decoration: underline; }
     <p class="kicker">Per chi lavoriamo</p>
     <h2>Chi sei? <span class="hl">Ti diciamo cosa facciamo per te.</span></h2>
     <div class="who" id="who">
-<button type="button" aria-expanded="true" aria-controls="who-0" data-i="0"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V4.5h6V7M3 13h18M11 13v2h2v-2"></path></svg><span>Hai un'azienda, un ufficio o un negozio?</span></button>
+<button type="button" aria-expanded="true" aria-controls="who-0" data-i="0"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M10.5 11.75h3v2.5h-3z"/><path d="M3 8h18v12H3z M9 8V5h6v3 M3 13h18"/></svg><span>Hai un'azienda, un ufficio o un negozio?</span></button>
 <div class="ans" id="who-0"><p class="pr">Puliamo quando non ci sei. Il mattino dopo trovi tutto in ordine.</p><ul class="mini"><li>Veniamo la sera, di notte o nel weekend</li><li>Verifichiamo il risultato a fine lavoro</li><li>Fattura e documenti sempre in regola</li></ul><a class="btn btn-y" href="#preventivo">Preventivo per la tua azienda</a></div>
-<button type="button" aria-expanded="false" aria-controls="who-1" data-i="1"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V3h14v18M2 21h20M8.5 7h2M13.5 7h2M8.5 11h2M13.5 11h2M8.5 15h2M13.5 15h2M10.5 21v-3h3v3"></path></svg><span>Amministri dei condomini?</span></button>
+<button type="button" aria-expanded="false" aria-controls="who-1" data-i="1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M8 6h2.5v2.5H8z M13.5 6H16v2.5h-2.5z M8 11h2.5v2.5H8z M13.5 11H16v2.5h-2.5z"/><path d="M5 21V3h14v18 M3 21h18 M10 21v-4h4v4"/></svg><span>Amministri dei condomini?</span></button>
 <div class="ans" hidden id="who-1"><p class="pr">Meno telefonate dei condòmini, scale e androni sempre in ordine.</p><ul class="mini"><li>Calendario fisso, sempre rispettato</li><li>Sacchi esposti e ritirati nei giorni giusti</li><li>Impresa regolare: visura e contributi in ordine</li></ul><a class="btn btn-y" href="#preventivo">Preventivo per il condominio</a></div>
-<button type="button" aria-expanded="false" aria-controls="who-2" data-i="2"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-5h4v5"></path></svg><span>Hai una casa da sistemare?</span></button>
+<button type="button" aria-expanded="false" aria-controls="who-2" data-i="2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M10 14h4v6.5h-4z"/><path d="M3 11.5L12 4l9 7.5 M5.5 9.5v11h13v-11"/></svg><span>Hai una casa da sistemare?</span></button>
 <div class="ans" hidden id="who-2"><p class="pr">Dopo i lavori, un trasloco o un cambio inquilino, te la consegniamo pronta.</p><ul class="mini"><li>Fine cantiere, sgomberi e pulizie a fondo</li><li>Veniamo anche per un solo appartamento</li><li>Prezzo scritto prima di iniziare</li></ul><a class="btn btn-y" href="#preventivo">Preventivo per casa tua</a></div>
 </div>
   </div>
@@ -915,10 +919,10 @@ a.rv-name:hover { text-decoration: underline; }
     <p class="kicker">Come lavoriamo</p>
     <h2>Quattro passi, <span class="hl">un lavoro fatto bene.</span></h2>
     <div class="car" id="car" tabindex="0" aria-label="I quattro passi, scorri di lato">
-      <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z"/></svg><b>Ci scrivi o ci chiami</b><span>Su WhatsApp puoi mandarci anche le foto degli ambienti.</span><em aria-hidden="true">1</em></div>
-      <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.8"/></svg><b>Sopralluogo gratuito</b><span>Veniamo a vedere di persona, senza impegno.</span><em aria-hidden="true">2</em></div>
-      <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l4 4v16H6zM14 2v5h5M9 12h7M9 16h5"/></svg><b>Preventivo scritto</b><span>Attività, frequenze e costi, voce per voce.</span><em aria-hidden="true">3</em></div>
-      <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><b>Intervento e controllo</b><span>Squadra puntuale e verifica del risultato.</span><em aria-hidden="true">4</em></div>
+      <div class="card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M7.25 9.5h2v2h-2z M11 9.5h2v2h-2z M14.75 9.5h2v2h-2z"/><path d="M3.5 4.5h17v12H11l-5 4v-4H3.5z"/></svg><b>Ci scrivi o ci chiami</b><span>Su WhatsApp puoi mandarci anche le foto degli ambienti.</span><em aria-hidden="true">1</em></div>
+      <div class="card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M9 9.5h2v2H9z"/><path d="M15.5 10.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z M14.4 14.4L20.5 20.5"/></svg><b>Sopralluogo gratuito</b><span>Veniamo a vedere di persona, senza impegno.</span><em aria-hidden="true">2</em></div>
+      <div class="card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M8.5 9.2h2v2h-2z M8.5 13.2h2v2h-2z M8.5 17.2h2v2h-2z"/><path d="M6 4.5h12V21H6z M9 3h6v3H9z M12.5 10.2H16 M12.5 14.2H16 M12.5 18.2H16"/></svg><b>Preventivo scritto</b><span>Attività, frequenze e costi, voce per voce.</span><em aria-hidden="true">3</em></div>
+      <div class="card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path d="M4 4h16v16H4z"/><path class="s" d="M8 12.5l3 3 5.5-6.5"/></svg><b>Intervento e controllo</b><span>Squadra puntuale e verifica del risultato.</span><em aria-hidden="true">4</em></div>
     </div>
     <div class="cdots" id="carDots"><button type="button" class="on" aria-label="Passo 1"></button><button type="button" aria-label="Passo 2"></button><button type="button" aria-label="Passo 3"></button><button type="button" aria-label="Passo 4"></button></div>
   </div>
@@ -1019,7 +1023,7 @@ a.rv-name:hover { text-decoration: underline; }
 
 <script src="assets/js/config.js?v=20261127"></script>
 <script src="assets/js/misura.js?v=20261127" defer></script>
-<script src="assets/js/consenso.js?v=20261127" defer></script>
+<script src="assets/js/consenso.js?v=20261208" defer></script>
 <script src="assets/js/recensioni.js?v=20261127" defer></script>
 <script>
 (() => {
@@ -1043,24 +1047,24 @@ a.rv-name:hover { text-decoration: underline; }
   const seeded = s => () => (s = (s * 16807) % 2147483647) / 2147483647;
 
   const ICONS = {
-    spray: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10h6v11H9zM10 10V7h4v3M14 7h3M19 5v1M21 7v1M19 9v1"/></svg>`,
-    bin: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6.5 7l1 14h9l1-14M10 11v6M14 11v6"/></svg>`,
-    moon: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>`,
-    cal: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4m-7 9.5 2 2 4-4"/></svg>`,
-    bag: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 9h11L19 21H5zM9 9c0-2.8 1.2-4.5 3-4.5S15 6.2 15 9M10 3.5l2 1.5 2-1.5"/></svg>`,
-    lift: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9.5 9 12 6.5 14.5 9M9.5 15l2.5 2.5 2.5-2.5"/></svg>`,
-    roller: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="14" height="6" rx="1.5"/><path d="M18 6h2.5v5H12v3M11 14h2v7h-2z"/></svg>`,
-    window: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg>`,
-    key: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8 20 3M16.5 6.5l2.5 2.5M14.5 8.5l2 2"/></svg>`,
-    box: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/></svg>`,
-    shield: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-4.5"/></svg>`,
-    house: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-5h4v5"/></svg>`,
-    shop: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></svg>`,
-    ladder: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v18M16 3v18M8 7h8M8 11h8M8 15h8M8 19h8"/></svg>`,
-    sparkle: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8zM18.5 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>`,
-    drop: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg>`,
-    shine: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>`,
-    layers: `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.5l9 5 9-5"/></svg>`
+    spray: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M18.6 3.4h1.8v1.8h-1.8z M20.4 6.6h1.8v1.8h-1.8z M18.6 9.8h1.8v1.8h-1.8z"/><path d="M8 11h8v10H8z M10 11V8h4v3 M9 5h6v3H9z M15 6.5h2"/></svg>`,
+    bin: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path d="M4.5 7h15 M9.5 7V4h5v3 M6.5 7l1 14h9l1-14"/><path class="s" d="M10 11v6 M14 11v6"/></svg>`,
+    moon: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M17.5 2.8l.85 2.05 2.05.85-2.05.85-.85 2.05-.85-2.05-2.05-.85 2.05-.85z"/><path d="M19.5 14.6A8 8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1z"/></svg>`,
+    cal: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M13 13h4v4h-4z"/><path d="M3.5 5.5h17v15h-17z M3.5 10h17 M8 3v4.5 M16 3v4.5"/></svg>`,
+    bag: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M8.3 10h7.4v2.6H8.3z"/><path d="M4 6.5h16 M5 6.5L6 4h12l1 2.5 M5.5 6.5L7 19h10l1.5-12.5 M9 21.5h.01 M15 21.5h.01"/></svg>`,
+    lift: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M8 7.5l2.6 3.6H5.4z M16 16.5l-2.6-3.6h5.2z"/><path d="M4 3h16v18H4z M12 3v18"/></svg>`,
+    roller: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M5.4 5.4h10.2v2.2H5.4z"/><path d="M4 4h13v5H4z M17 6.5h3.5V12H11v3 M9.5 15h3v6h-3z"/></svg>`,
+    window: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M6 5h4.4L6 9.4z"/><path d="M4 3h16v18H4z M12 3v18 M4 12h16"/></svg>`,
+    key: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M6.5 11h2v2h-2z"/><path d="M11.5 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z M11.5 12H21 M17.5 12v3.5 M20.5 12v2.5"/></svg>`,
+    box: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M6.9 5.55l1.8-.9 9 4.5-1.8.9z"/><path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z M3 7.5L12 12l9-4.5 M12 12v9"/></svg>`,
+    shield: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 3l8 3v5.5c0 4.6-3.4 8-8 9.5-4.6-1.5-8-4.9-8-9.5V6z"/><path class="s" d="M8.5 12l2.5 2.5 4.5-5"/></svg>`,
+    house: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M10 14h4v6.5h-4z"/><path d="M3 11.5L12 4l9 7.5 M5.5 9.5v11h13v-11"/></svg>`,
+    shop: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M7.5 12.5h5v4.5h-5z"/><path d="M3.5 4h17v5h-17z M9.2 4v5 M14.8 4v5 M5 9v11.5h14V9 M3 20.5h18"/></svg>`,
+    ladder: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M19.5 3l2.6 3.6h-5.2z"/><path d="M6 21L9 3 M13 21L16 3 M8.4 7h6.8 M7.6 12h6.8 M6.8 17h6.8"/><path class="s" d="M19.5 7v6"/></svg>`,
+    sparkle: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M18 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/><path d="M10.5 3l1.9 5.6L18 10.5l-5.6 1.9L10.5 18l-1.9-5.6L3 10.5l5.6-1.9z"/></svg>`,
+    drop: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 3s6 7.2 6 11.5a6 6 0 0 1-12 0C6 10.2 12 3 12 3z"/><path class="s" d="M9 14.5a3 3 0 0 0 3 3"/></svg>`,
+    shine: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M7 4h10l4 5H3z"/><path d="M7 4h10l4 5-9 11L3 9z M3 9h18 M9.5 9L12 20l2.5-11 M7 4l2.5 5L12 4l2.5 5L17 4"/></svg>`,
+    layers: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path class="f" d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M12 3l9 4.5-9 4.5-9-4.5z M3 12l9 4.5 9-4.5 M3 16.5L12 21l9-4.5"/></svg>`
   };
   /* ---------- immagini: una foto per ogni servizio ---------- */
   const SERVICES = [
@@ -1408,17 +1412,17 @@ a.rv-name:hover { text-decoration: underline; }
   /* ---------- 6. Preventivo a passi ---------- */
   const pv = document.getElementById('pv');
   const PI = {
-    uffici: '<path d="M4 21V5l8-2v18M12 8h8v13M8 8v.01M8 12v.01M8 16v.01M16 12v.01M16 16v.01M2 21h20"/>',
-    condomini: '<path d="M3 21V9l9-6 9 6v12M9 21v-6h6v6M7 11h.01M17 11h.01"/>',
-    cantiere: '<path d="M4 20h16M6 20v-6l6-4 6 4v6M10 10V4h4v6"/>',
-    sgomberi: '<path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/>',
-    vetrate: '<path d="M4 4h16v16H4zM12 4v16M4 12h16"/>',
-    pavimenti: '<path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.5l9 5 9-5"/>',
-    pin: '<path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
-    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    uffici: '<path class="f" d="M15.5 12h2.5v2.5h-2.5z M15.5 16.5h2.5V19h-2.5z"/><path d="M4 21V4h9v17 M13 9h7v12 M2.5 21h19 M7 8h3 M7 12h3 M7 16h3"/>',
+    condomini: '<path class="f" d="M8 6h2.5v2.5H8z M13.5 6H16v2.5h-2.5z M8 11h2.5v2.5H8z M13.5 11H16v2.5h-2.5z"/><path d="M5 21V3h14v18 M3 21h18 M10 21v-4h4v4"/>',
+    cantiere: '<path class="f" d="M4.5 16a7.5 7.5 0 0 1 15 0z"/><path d="M4.5 16a7.5 7.5 0 0 1 15 0 M2.5 16h19v2.5h-19z M9.5 9.6V16 M14.5 9.6V16"/>',
+    sgomberi: '<path class="f" d="M6.9 5.55l1.8-.9 9 4.5-1.8.9z"/><path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z M3 7.5L12 12l9-4.5 M12 12v9"/>',
+    vetrate: '<path class="f" d="M6 5h4.4L6 9.4z"/><path d="M4 3h16v18H4z M12 3v18 M4 12h16"/>',
+    pavimenti: '<path class="f" d="M12 9h5.5l1.85 6H12z"/><path d="M3 20.5L6.5 9h11l3.5 11.5z M12 9v11.5 M4.65 15h14.7"/>',
+    pin: '<path class="f" d="M10.5 8h3v3h-3z"/><path d="M12 21s-6.5-6-6.5-11.5a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21z"/>',
+    clock: '<path class="f" d="M11 11h2v2h-2z"/><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z M12 6.5V12l3.5 2.2"/>',
     wa: '<path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c.3 2.6 2.4 5.3 5.5 6.3l1.3-1.4-2-1-1 .9c-1-.5-2-1.4-2.6-2.6l.9-1-1-2z"/>'
   };
-  const pico = k => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${PI[k] || PI.uffici}</svg>`;
+  const pico = k => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">${PI[k] || PI.uffici}</svg>`;
   const PQ = [
     { k: 'Servizio', q: 'Cosa dobbiamo pulire?', o: SERVICES.map(s => [s.name, s.k]) },
     { k: 'Zona', q: 'In che zona?', o: [['Milano', 'pin'], ['Sesto San Giovanni', 'pin'], ['Monza', 'pin'], ['Altro comune', 'pin']] },
