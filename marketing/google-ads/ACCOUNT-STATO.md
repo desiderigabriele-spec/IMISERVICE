@@ -106,3 +106,17 @@ Budget totale 10 €/giorno, scelto dal cliente.
 - Ricerca: 12 nuove parole chiave "… milano" (4 per gruppo, frase + esatta). Testi dei 5 annunci da "Sesto" a "Milano", percorsi uffici/milano, condomini/milano, impresa-pulizie/milano.
 - PMax: titoli, titoli lunghi e descrizioni con "Sesto" sostituiti da versioni con "Milano".
 - Campagna di ricerca ritrovata in pausa alle 17:17 (gruppi, annunci e parole chiave) dopo l'accensione delle 11:40: riattivato tutto. Causa da verificare nella Cronologia modifiche.
+
+## Controllo dell'8/12/2026: nessun cliente vero
+Dati 2–8/12.
+- **Ricerca:** 29 clic, ~37 €, 0 contatti. Quota impressioni 11%, di cui il 50% persa per budget. Solo ~5 clic venivano da chi cercava un'impresa a Milano. Il resto: altre città (Ascoli, Chieti, Savona…), concorrenti (Dussmann, Sugi, Seven…), chi cerca lavoro ("imprese di pulizie milano lavora con noi"). Causa: la parola chiave a frase "impresa pulizie" da sola ha speso 23,73 €.
+- **PMax:** ~25 €, ~710 clic, 7 "Contatto", tutti da telefono e quasi tutti da YouTube. Il cliente dice che i messaggi arrivati erano di persone che avevano sbagliato: i "contatti" PMax sono tocchi sul pulsante WhatsApp, non richieste vere. PMax impara da questi tocchi e cerca altre persone simili.
+
+**Fatto l'8/12:**
+- Ricerca, parole escluse a frase (107): ricerca di lavoro (lavora con noi, curriculum, candidatura, annunci, addetto/a…), concorrenti, ~60 città fuori zona, domande informative (ateco, regole, trovare clienti…).
+- Ricerca, gruppo "Impresa di pulizie": in pausa le parole a frase "impresa pulizie", "impresa di pulizie", "ditta di pulizie", "imprese di pulizie". Aggiunte a corrispondenza esatta: impresa pulizie, impresa di pulizie, imprese di pulizie, imprese di pulizia, ditta di pulizie, ditta pulizie, ditta pulizie milano, imprese di pulizia milano.
+- Le parole singole "uffici", "condominio" ecc. nei gruppi sono **escluse** (servono a mandare ogni ricerca al gruppo giusto): non toccarle.
+
+**Da decidere col cliente:** mettere in pausa PMax e spostare i 10 €/giorno sulla Ricerca. Non fatto: serve il suo ok.
+
+**Sito (stesso giorno):** il pulsante WhatsApp fisso in basso su telefono ora porta al modulo a 3 domande. Così ogni messaggio arriva già con servizio, zona e tempi, e un tocco per sbaglio non manda niente. L'apertura animata dura meno, si salta scorrendo e si vede una volta per visita.
