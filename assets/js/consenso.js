@@ -32,15 +32,15 @@
 
   const css = `
 #ck { position: fixed; z-index: 60; left: 12px; right: 12px; bottom: calc(var(--ck-b, 12px) + env(safe-area-inset-bottom, 0px)); max-width: 400px; margin-inline: auto;
-  background: #FFFDF8; color: #0E1A2B; border: 1px solid #E3DCCD; border-radius: 18px; box-shadow: 0 14px 40px rgba(14, 26, 43, .22); padding: 14px 14px 12px;
+  background: #FFFDF8; color: #0E1A2B; border: 1px solid #E3DCCD; border-radius: 0; box-shadow: 0 14px 40px rgba(14, 26, 43, .22); padding: 14px 14px 12px;
   font: 500 14px/1.45 "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif; transform: translateY(16px); opacity: 0; transition: transform .35s ease, opacity .35s ease; }
 #ck.on { transform: none; opacity: 1; }
 @media (min-width: 768px) { #ck { left: 20px; right: auto; margin: 0; width: 380px; } }
 #ck p { margin: 0 34px 10px 0; }
 #ck a { color: #0E1A2B; font-weight: 700; }
-#ck .x { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; border-radius: 50%; background: transparent; color: #5B6474; font-size: 20px; line-height: 1; cursor: pointer; }
+#ck .x { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; border-radius: 0; background: transparent; color: #5B6474; font-size: 20px; line-height: 1; cursor: pointer; }
 #ck .b { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-#ck .b button { font-family: inherit; font-weight: 800; font-size: 14px; line-height: 1; padding: 12px 10px; border-radius: 999px; cursor: pointer; border: 2px solid #0E1A2B; background: #fff; color: #0E1A2B; }
+#ck .b button { font-family: inherit; font-weight: 800; font-size: 14px; line-height: 1; padding: 12px 10px; border-radius: 0; cursor: pointer; border: 2px solid #0E1A2B; background: #fff; color: #0E1A2B; }
 #ck .b button.ok { background: #0E1A2B; color: #fff; }
 #ck .pers { display: block; margin: 9px auto 0; border: 0; background: none; font-family: inherit; font-weight: 700; font-size: 13px; line-height: 1; color: #5B6474; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 4px; }
 #ck .cats { display: none; margin: 0 0 10px; border-top: 1px solid #E3DCCD; }
@@ -49,8 +49,8 @@
 #ck label { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 9px 0; border-bottom: 1px solid #E3DCCD; cursor: pointer; }
 #ck label b { font-weight: 800; }
 #ck label small { grid-column: 1; color: #5B6474; font-size: 12.5px; line-height: 1.4; }
-#ck input { grid-row: 1 / span 2; grid-column: 2; align-self: center; width: 40px; height: 22px; appearance: none; -webkit-appearance: none; border-radius: 99px; background: #D5CDBD; position: relative; cursor: pointer; transition: background .2s; margin: 0; }
-#ck input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform .2s; }
+#ck input { grid-row: 1 / span 2; grid-column: 2; align-self: center; width: 40px; height: 22px; appearance: none; -webkit-appearance: none; border-radius: 0; background: #D5CDBD; position: relative; cursor: pointer; transition: background .2s; margin: 0; }
+#ck input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 0; background: #fff; transition: transform .2s; }
 #ck input:checked { background: #12793D; }
 #ck input:checked::after { transform: translateX(18px); }
 #ck input:disabled { opacity: .55; cursor: default; }
